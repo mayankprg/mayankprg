@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Mayank Rawat - Full Stack and Forward Deployed Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a0f"/>
+      <stop offset="55%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#070a0f"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5a3"/>
+      <stop offset="55%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5a3" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.28"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background & Grid -->
+  <rect width="1200" height="220" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="220" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Glowing Waves -->
+  <path fill="url(#waveGrad1)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="
+        M0,165 C250,130 450,200 720,165 C950,135 1080,185 1200,155 L1200,220 L0,220 Z;
+        M0,155 C280,195 520,125 780,170 C980,200 1100,140 1200,165 L1200,220 L0,220 Z;
+        M0,165 C250,130 450,200 720,165 C950,135 1080,185 1200,155 L1200,220 L0,220 Z
+      "/>
+  </path>
+  <path fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.75">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="
+        M0,165 C250,130 450,200 720,165 C950,135 1080,185 1200,155;
+        M0,155 C280,195 520,125 780,170 C980,200 1100,140 1200,165;
+        M0,165 C250,130 450,200 720,165 C950,135 1080,185 1200,155
+      "/>
+  </path>
+
+  <!-- Top Terminal Bar -->
+  <circle cx="34" cy="28" r="5" fill="#ff5f56"/>
+  <circle cx="52" cy="28" r="5" fill="#ffbd2e"/>
+  <circle cx="70" cy="28" r="5" fill="#27c93f"/>
+  <text x="92" y="33" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">~/mayankprg/README.md</text>
+
+  <!-- Pulsing Status Dot -->
+  <circle cx="1030" cy="28" r="4.5" fill="#00e5a3">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1044" y="33" fill="#00e5a3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">ONLINE · INDIA</text>
+
+  <!-- Main Title -->
+  <text x="600" y="102" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="52" font-weight="700" letter-spacing="-1">
+    Mayank Rawat
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="138" text-anchor="middle" fill="url(#accentGrad)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600">
+    Full Stack &amp; Forward Deployed Engineer · AI-Native Builder
+  </text>
+</svg>

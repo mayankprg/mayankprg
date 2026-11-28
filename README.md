@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070a0f,50:00e5a3,100:38bdf8&height=210&section=header&text=Mayank%20Rawat&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%26%20Forward%20Deployed%20Engineer%20%E2%80%A2%20AI-Native%20Builder&descAlignY=60&descSize=18" width="100%" alt="Mayank Rawat Header" />
+<img src="./assets/header.svg" width="100%" alt="Mayank Rawat — Full Stack & Forward Deployed Engineer" />
 
 <!-- Animated Typing SVG -->
 <a href="https://mayankprg.github.io">
@@ -69,4 +69,4 @@
 </div>
 
 <!-- Animated Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070a0f,50:00e5a3,100:38bdf8&height=110&section=footer" width="100%" alt="Footer Wave" />
+<img src="./assets/footer.svg" width="100%" alt="Footer Wave" />
