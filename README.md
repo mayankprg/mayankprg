@@ -22,7 +22,7 @@
 
 - **Full Stack & Forward Deployed Engineer** at **Sri Datta Group InfoTech** (`2025 – Present`) — delivering end-to-end enterprise software for **Hindustan Aeronautics Limited (HAL)** using **.NET / ASP.NET Core**, **Angular**, and **PostgreSQL**.
 - **Core Enterprise Systems Built:** Multi-level Suggestion Management (`HoD → LCOM → Approval Committee`), Policy-Based Authorization (`Roles > Policy Groups > Policy Statements`), Time Estimation & Booking/Clocking, Awards, Patents, Reusable Multi-File Uploads, and Centralized Lookup Master.
-- **Education & Credentials:** **BCA** at **Manipal University Jaipur** *(Expected Sep 2026)* · **Full-Stack Web Development Specialization** *(University of London)* · **Databases & SQL for Data Science with Python** *(IBM)*.
+- **Education & Credentials:** **BCA** at **Manipal University Jaipur** *(Sep 2026)* · **Full-Stack Web Development Specialization** *(University of London)* · **Databases & SQL for Data Science with Python** *(IBM)*.
 
 ---
 
